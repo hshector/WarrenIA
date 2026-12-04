@@ -1,0 +1,21 @@
+# Paths or globs (relative to the repo root) left out of the public mirror.
+# Scheduled jobs with API keys: they would fail every day there.
+.github/workflows/backtest.yml
+.github/workflows/logos.yml
+.github/workflows/market-data.yml
+.github/workflows/public-data.yml
+# Third-party skills (copied from other repos); warrenia-ui is ours and stays.
+.claude/skills/LICENSE-emilkowalski-skills
+.claude/skills/animate
+.claude/skills/animate-expo
+.claude/skills/apple-design
+.claude/skills/break-ui
+.claude/skills/emil-design-eng
+.claude/skills/mobile-native
+.claude/skills/remotion-*
+.claude/skills/review-animations
+.claude/skills/ui-demo
+skills-lock.json
+# The mirror tooling itself and its denylist.
+.public
+.github/workflows/publish-public.yml

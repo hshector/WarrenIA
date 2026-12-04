@@ -175,7 +175,7 @@ def _check_sec(ua: str) -> Check:
     if not ua:
         return Check("SEC_USER_AGENT", False, "No configurado: sin capitalización ni sectores.", fatal=False)
     if not re.search(r"\S+\s+\S+@\S+\.\S+", ua):
-        return Check("SEC_USER_AGENT", False, 'Debe ser "Nombre email@dominio.com", por ejemplo "WarrenIA tu@gmail.com".')
+        return Check("SEC_USER_AGENT", False, 'Debe ser "Nombre email@dominio.com", por ejemplo "WarrenIA tu@ejemplo.com".')
     try:
         r = requests.get("https://www.sec.gov/files/company_tickers_exchange.json", headers={"User-Agent": ua}, timeout=30)
     except requests.RequestException as e:
