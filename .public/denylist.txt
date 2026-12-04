@@ -1,0 +1,27 @@
+# Case-insensitive extended regexes. If any matches a file name or a text file
+# of the exported tree, the public mirror is NOT published.
+# Add a term here in the same PR that introduces something private.
+
+# People
+h[eé]ctor
+\belena\b
+\bele\b
+sanchis
+hspont
+hshector
+evict2001
+# Personal emails (only example.com / noreply are fine)
+@gmail\.
+@hotmail\.
+@outlook\.
+@icloud\.
+@yahoo\.
+# Secrets
+sb_secret_[a-z0-9_-]{8,}
+eyJhbGciOi[a-z0-9._-]{20,}
+^-----BEGIN [A-Z ]*PRIVATE KEY-----[[:space:]]*$
+postgres(ql)?://[^ "'`]+:[^ "'`@]+@
+(ghp|gho|ghs|github_pat)_[a-z0-9_]{20,}
+AKIA[0-9A-Z]{16}
+AIza[0-9a-z_-]{35}
+sk-ant-[a-z0-9-]{10,}

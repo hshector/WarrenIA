@@ -1,0 +1,2 @@
+# GLOB<TAB>PERL_REGEX<TAB>TEXT, applied in order to the exported text files. {{OWNER}} = owner of the public repo.
+*	hshector/(?i:warrenia)	{{OWNER}}/warrenia

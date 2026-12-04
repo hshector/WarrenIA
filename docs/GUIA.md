@@ -58,7 +58,7 @@ Las notificaciones push necesitan un par de claves (VAPID) que se crea una sola 
 |---|---|
 | `NEXT_PUBLIC_VAPID_PUBLIC_KEY` | la *Public key* |
 | `VAPID_PRIVATE_KEY` | la *Private key* |
-| `VAPID_SUBJECT` | tu e-mail, p. ej. `hectorsanchispont@gmail.com` |
+| `VAPID_SUBJECT` | tu e-mail, p. ej. `tu-email@ejemplo.com` |
 
 3. Pestaña **Deployments** → en el último despliegue, menú **⋯ → Redeploy**. Sin redesplegar, la clave pública no llega a la web.
 
@@ -70,7 +70,7 @@ El aviso diario lo envía el proceso de GitHub, no Vercel.
 2. Crea dos secrets:
    - `VAPID_PRIVATE_KEY`: la misma *Private key*.
    - `VAPID_SUBJECT`: tu e-mail.
-3. En esa misma página, comprueba que existe **`SEC_USER_AGENT`** con el formato `WarrenIA tu-email@gmail.com`. Sin él no hay fundamentales.
+3. En esa misma página, comprueba que existe **`SEC_USER_AGENT`** con el formato `WarrenIA tu-email@ejemplo.com`. Sin él no hay fundamentales.
 
 ## Paso 5. Activar las notificaciones en el móvil (3 min)
 

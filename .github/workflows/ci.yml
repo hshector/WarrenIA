@@ -41,7 +41,7 @@ jobs:
 
   e2e:
     needs: [engine, web]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright has no Chromium build for ubuntu-latest (26.04) yet
     env:
       CI: "1"
       WARRENIA_CONFIG_DIR: ${{ github.workspace }}/config
