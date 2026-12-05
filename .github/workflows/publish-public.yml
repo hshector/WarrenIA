@@ -1,7 +1,8 @@
 name: Publish public mirror
 
 # Manual: Actions → «Publish public mirror» → Run workflow (also from the GitHub app).
-# Builds a clean copy with .public/export.sh and pushes it to vars.PUBLIC_REPO with a deploy key.
+# Builds a clean copy with .public/export.sh and pushes it to vars.PUBLIC_REPO
+# with secrets.PUBLIC_TOKEN (fine-grained, Contents: read and write) or secrets.PUBLIC_DEPLOY_KEY.
 on:
   workflow_dispatch:
 
@@ -32,5 +33,6 @@ jobs:
         env:
           PUBLIC_GIT_NAME: ${{ vars.PUBLIC_GIT_NAME }}
           PUBLIC_GIT_EMAIL: ${{ vars.PUBLIC_GIT_EMAIL }}
+          PUBLIC_TOKEN: ${{ secrets.PUBLIC_TOKEN }}
           DEPLOY_KEY: ${{ secrets.PUBLIC_DEPLOY_KEY }}
         run: .public/push.sh "$RUNNER_TEMP/public"
